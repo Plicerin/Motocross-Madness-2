@@ -1,5 +1,9 @@
 # Motocross Madness 2 enhancements
 
+[![Build 69 RC1 cover featuring an airborne rider from the original Motocross Madness 2 opening film](media/rc1-cover.png)](https://plicerin.github.io/Motocross-Madness-2/)
+
+[Explore the upgrades and download RC1](https://plicerin.github.io/Motocross-Madness-2/)
+
 Build 69 RC1 is an unofficial Windows mod for an existing copy of *Motocross Madness 2*. It brings widescreen racing, sharper artwork and a more legible race HUD to the original game. Dirt bump mapping starts enabled. Press **F9** during a race to see the difference from the same spot.
 
 ## What changes in a race?
