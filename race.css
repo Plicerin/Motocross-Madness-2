@@ -60,7 +60,6 @@ h2{font-size:clamp(2.9rem,5vw,4.8rem);letter-spacing:-.025em}
 details{border-block-start:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:15px;font-weight:700;padding:15px 0}
 summary::-webkit-details-marker{display:none}summary span{font:1.4rem/1 var(--mono)}details[open] summary span{transform:rotate(45deg)}
-.recovery p{max-width:76ch}.recovery img{width:100%;height:auto;display:block;margin:15px 0 22px}
 .pit{color:var(--paper);background:var(--ink);position:relative}
 .pit:before{content:"";display:block;height:8px;background:repeating-conic-gradient(#172937 0% 25%,#edb58a 0% 50%) 0 0/16px 16px}
 .pit .label{color:#ff9b66}.pit-intro{max-width:77ch;color:#eee6d6}

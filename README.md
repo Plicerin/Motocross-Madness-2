@@ -15,15 +15,11 @@ Build 69 RC1 is an unofficial Windows mod for an existing copy of *Motocross Mad
 | Tracks and scenery | Updated ground, sky and trackside artwork. Trees remain visible farther away, trunks have sharper bark, and detailed foliage appears earlier as you approach. |
 | Widescreen and HUD | Races support 3440 × 1440, with aspect-correct menus, clearer race text and a proportional speedometer. The HUD can show both FPS and milliseconds per frame. |
 | Controls | Xbox **Start** opens the in-race menu. Keyboard **Escape** opens it too. Connect the controller before starting the game. |
-| Startup and Alt+Tab | The launcher skips copying artwork that already matches RC1 and logs the time from Play to the menu. Texture recovery addresses scenery picking up the wrong artwork after returning to the game. |
+| Startup | The launcher skips copying artwork that already matches RC1 and logs the time from Play to the menu. |
 
 ![The same rise on Razorback Ridge with dirt lighting off and on](media/razorback-dirt.png)
 
 *Razorback Ridge, development comparison. Look at the highlights and shadows on the face of the rise.*
-
-![Portable toilets displaying a numbered podium texture before the recovery fix and their blue doors after it](media/texture-recovery.jpg)
-
-*The same texture reload in Builds 67 and 68. Build 69 RC1 carries forward the recovery fix.*
 
 ## Before downloading
 
@@ -47,10 +43,10 @@ Supported SHA-256: `6529b3d222adad7f906362c26893babc3754bb8649119928656e8447dc5e
 
 For a full uninstall, close the game and launcher, then run **Uninstall.cmd** from the extracted download. Select the same game executable. The uninstaller restores the pre-install files and keeps rider profiles and replays. The launcher also has an **Undo** action for its most recent settings change.
 
-If startup stalls, the launcher records timings in `MCM2-RC1\assets\logs`. When reporting a problem, include the track, race type, display resolution and whether you switched away from the game. Logs can contain local file paths.
+If startup stalls, the launcher records timings in `MCM2-RC1\assets\logs`. When reporting a problem, include the track, race type and display resolution. Logs can contain local file paths.
 
 ## RC1 test coverage
 
-Build 69 was play-tested at 3440 × 1440, including the F9 toggle and returning from Alt+Tab. The packaged installer was tested in a separate game folder on the development PC. It rejected an unsupported executable, applied the selected assets, passed launcher preparation, and restored the original files while preserving a save changed after installation. First launch on a fresh Windows machine remains unverified.
+Testing on the development PC covered racing at 3440 × 1440 and toggling dirt lighting with F9. The packaged installer was tested in a separate game folder on the development PC. It rejected an unsupported executable, applied the selected assets, passed launcher preparation, and restored the original files while preserving a save changed after installation. Testing on a second PC is still pending.
 
 Motocross Madness 2 and its original artwork belong to their respective owners. RC1 distributes patch data for use with the player's own game. The package includes dgVoodoo components by Dege and uses ReShade by crosire and contributors. See the included **NOTICE.txt** for credits.

@@ -56,7 +56,6 @@
       <article><h3>Widescreen &amp; HUD</h3><p>Race at 3440 × 1440 with aspect-correct menus, clearer race text and a proportional speedometer. The HUD can show FPS and frame time.</p></article>
       <article><h3>Controls &amp; startup</h3><p>Open the in-race menu with Xbox <strong>Start</strong> or <strong>Esc</strong>. Connect the pad before launch. The launcher skips copying artwork already in place and logs time to the menu.</p></article>
     </div>
-    <details class="recovery"><summary>See the Alt+Tab texture fix <span aria-hidden="true">+</span></summary><div><p>After switching back to a race, trackside props could pick up the podium artwork. These development captures show the same reload before and after the fix carried into RC1.</p><img src="media/texture-recovery.jpg" width="1280" height="342" loading="lazy" alt="Build 67 shows numbered podium panels on the portable toilets. Build 68 restores their blue doors."></div></details>
   </section>
 
   <section id="download" class="pit"><div class="wrap section">
@@ -73,7 +72,7 @@
       <li><strong>Install and play.</strong> Close the game and launcher. Run <code>Setup.exe</code> and select your working <code>MCM2.EXE</code>. Then open <code>MCM2-RC1\Launcher.exe</code> inside the game folder and choose <strong>Play</strong>.</li>
     </ol>
     <details><summary>Executable compatibility <span aria-hidden="true">+</span></summary><p>Setup needs write access, matching original artwork and this 32-bit executable. It checks the checksum automatically. Supported MCM2.EXE SHA-256:</p><code class="digest">6529b3d222adad7f906362c26893babc3754bb8649119928656e8447dc5ef17c</code></details>
-    <details><summary>Uninstall, logs &amp; test coverage <span aria-hidden="true">+</span></summary><p>Close the game and launcher. Run <code>Uninstall.cmd</code> from the extracted download and select the same game executable. Rider profiles and replays stay in place. Startup logs are under <code>MCM2-RC1\assets\logs</code>.</p><p>Build 69 was play-tested at 3440 × 1440, including F9 and Alt+Tab. Installation, preparation and uninstall were verified in a separate game folder. First launch on a fresh Windows machine remains unverified.</p></details>
+    <details><summary>Uninstall, logs &amp; test coverage <span aria-hidden="true">+</span></summary><p>Close the game and launcher. Run <code>Uninstall.cmd</code> from the extracted download and select the same game executable. Rider profiles and replays stay in place. Startup logs are under <code>MCM2-RC1\assets\logs</code>.</p><p>Testing on the development PC covered racing at 3440 × 1440 and toggling dirt lighting with F9. Installation, preparation and uninstall were verified in a separate game folder on that PC. Testing on a second PC is still pending.</p></details>
   </div></section>
 </main>
 <footer class="wrap"><span class="plate small" aria-hidden="true">M2</span><p>Unofficial community enhancement. Game and original artwork belong to their respective owners. Built with dgVoodoo and ReShade.</p><a href="#main">Back to top ↑</a></footer>
